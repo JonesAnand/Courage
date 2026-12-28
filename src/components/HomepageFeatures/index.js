@@ -1,3 +1,4 @@
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import clsx from 'clsx';
 import Heading from '@theme/Heading';
 import styles from './styles.module.css';
@@ -33,12 +34,14 @@ const FeatureList = [
 ];
 
 function Feature({title, Svg, image, description}) {
+  const imageUrl = useBaseUrl(image || '');
+
   return (
     <div className={clsx('col col--4')}>
       <div className="text--center">
         {image ? (
   <img
-    src={image}
+    src={imageUrl}
     alt={title}
     className={styles.featureSvg}
   />
