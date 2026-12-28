@@ -24,7 +24,7 @@ const FeatureList = [
   },
   {
     title: 'Inspire Yourself and Others',
-    image: '/img/Inspire-Yourself-and-Others.jpg',
+    image: '/img/inspire-yourself-and-others.jpg',
     description: (
       <>
         True courage inspires change. Explore motivational stories, powerful lessons, and inspiring ideas that encourage you to believe in yourself and make a positive difference in the world.
