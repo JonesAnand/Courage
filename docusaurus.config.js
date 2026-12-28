@@ -11,7 +11,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'Motivation World',
-  tagline: 'Face Your Fears. Believe in Yourself. Rise Above Challenges.Dinosaurs are cool',
+  tagline: 'Face Your Fears. Believe in Yourself. Rise Above Challenges.',
   favicon: 'img/website-icon.jpg',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
