@@ -20,7 +20,7 @@ function HomepageHeader() {
           <Link
             className="button button--secondary button--lg"
             to="/docs/intro">
-            Start Your Motivation Journey 🚀
+            🚀Start Your Motivation Journey 🚀
           </Link>
         </div>
       </div>
