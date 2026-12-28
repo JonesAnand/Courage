@@ -1,7 +1,8 @@
 {
-  "label": "Tutorial - Extras",
+  "label": "Practicing Courage",
   "position": 3,
   "link": {
-    "type": "generated-index"
+    "type": "generated-index",
+    "description": "Practice courage through challenges, reflection, and learning."
   }
 }
